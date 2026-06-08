@@ -4,6 +4,10 @@ terraform {
       source = "okta/okta"
       version = "~> 6.11.0"
     }
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 6.0"
+    }
   }
 }
 
@@ -15,4 +19,9 @@ provider "okta" {
   private_key_id = "[PRIVATE KEY ID - KID]"
   private_key = "[PRIVATE KEY]"
   scopes = ["okta.groups.manage", "okta.policies.manage", "okta.apps.manage"]
+}
+
+#Configure the AWS Provider
+provider "aws" {
+  region = "us-east-1"
 }
