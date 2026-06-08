@@ -81,7 +81,7 @@ For local development, set these values in a `.env` file at the project root. Th
 - App resources use OIN preconfigured templates where available. OIN identifier strings should be checked against the Okta Integration Network catalog before deploying.
 - Team-based groups are used for simplicity. In production, entitlement-based group naming (`snowflake_read`, `aws_console_access`) is preferable for auditability and to avoid hardcoded exceptions as the org scales.
 - The `amazon_aws_sso` preconfigured app handles the Okta side of the AWS IAM Identity Center integration. The AWS side must also be configured to trust Okta as an external identity provider.
-
+- Since this pipeline requires valid AWS credentials and a provisioned S3 bucket, the Terraform Init step will fail without these configured as GitHub Actions secrets.
 
 ## Future Considerations
 
