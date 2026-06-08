@@ -13,11 +13,11 @@ terraform {
 
 # Configure the Okta Provider
 provider "okta" {
-  org_name = "[ORG NAME e.g. dev-123456]"
+  org_name = var.okta_org_name
   base_url = "okta.com"
-  client_id = "[APP CLIENT_ID]"
-  private_key_id = "[PRIVATE KEY ID - KID]"
-  private_key = "[PRIVATE KEY]"
+  client_id = var.okta_client_id
+  private_key_id = var.okta_private_key_id
+  private_key = var.okta_private_key
   scopes = ["okta.groups.manage", "okta.policies.manage", "okta.apps.manage"]
 }
 
