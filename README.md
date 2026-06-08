@@ -11,6 +11,13 @@ This project manages two categories of infrastructure through a single pipeline:
 - **AWS**: A least privilege EC2 bastion host with associated security group and role
 
 
+## Prerequisites
+- S3 bucket provisioned for Terraform state
+- GitHub Actions secrets configured
+- Okta OAuth 2.0 service app created with appropriate scopes
+- AWS IAM user or role with permissions to manage EC2 and IAM resources
+
+
 ## Pipeline
 
 On pull request open/update:
